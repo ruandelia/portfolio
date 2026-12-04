@@ -23,7 +23,10 @@
       "Bash(gcloud *)",
       "Bash(git push *)",
       "Bash(git reset *)",
-      "Bash(git rebase *)"
+      "Bash(git rebase *)",
+      "Bash(git switch *)",
+      "Bash(git checkout *)",
+      "Bash(git merge *)"
     ]
   }
 }
